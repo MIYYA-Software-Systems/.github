@@ -11,4 +11,4 @@ GitHub uses these files for any repository under this account that does not defi
 - [Code of conduct](./CODE_OF_CONDUCT.md)
 - [Support](./SUPPORT.md)
 - [Pull request template](./PULL_REQUEST_TEMPLATE.md)
-- [Issue templates](./ISSUE_TEMPLATE)
+- [Issue templates](./.github/ISSUE_TEMPLATE)
